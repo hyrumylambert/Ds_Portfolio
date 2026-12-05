@@ -1,6 +1,6 @@
 ---
 layout: cv
-title: Hyrum Lamberts's CV
+title: Hyrum Lamberts's
 ---
 # Hyrum Lambert
 Student at BYUI.
