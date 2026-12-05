@@ -3,7 +3,7 @@ layout: cv
 title: Hyrum Lamberts's CV
 ---
 # Hyrum Lambert
-Physicist, Mathematician, Cambridge professor.
+Student at BYUI.
 
 <div id="webaddress">
 <a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
@@ -13,11 +13,11 @@ Physicist, Mathematician, Cambridge professor.
 
 ## Currently
 
-Standing on the shoulders of giants
+Pursuing a degree in data science.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Mathmatics, Excell, Programming
 
 
 ### Research interests
