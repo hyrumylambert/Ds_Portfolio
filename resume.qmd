@@ -1,89 +1,70 @@
 ---
 layout: cv
-title: Hyrum Lamberts's
+title: Hyrum Lambert's CV
 ---
 # Hyrum Lambert
-Student at BYUI.
+Data Science Student at BYU-Idaho | Rexburg, Idaho
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+| <a href="https://www.linkedin.com/in/hyrum-lambert-a8a758250/">LinkedIn</a>
+| <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a>
 </div>
 
 
 ## Currently
 
-Pursuing a degree in data science.
+Pursuing a degree in data science at Brigham Young University–Idaho (expected 2028). Looking for internship and entry-level opportunities in data analysis, databases, and data science.
 
 ### Specialized in
 
-Mathmatics, Excell, Programming
+SQL and MySQL, database management, Microsoft Excel, programming, data analysis
 
+### Interests
 
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Using technology to solve real-world problems, making processes more efficient, working with data, and improving existing systems.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`2022 - 2029 (expected)`
+__Brigham Young University–Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- B.S. in Data Science
+- GPA: 3.691
 
 
+## Technical Skills
 
-## Awards
+### Data and databases
 
-`2012`
-President, *Royal Society*, London, UK
+SQL, MySQL, database design and management
 
-Associate, *French Academy of Science*, Paris, France
+### Tools and languages
 
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+Microsoft Excel, Python, Git and GitHub, Quarto
 
 
-## Occupation
+## Experience
 
-`1600`
-__Royal Mint__, London
+`Jun 2021 - Jul 2023`
+__Curry Ace Hardware__, Massachusetts
 
-- Warden
-- Minted coins
+- Retail Cashier (part-time)
+- Handled customer transactions accurately in a fast-paced, on-site setting
+- Coordinated deliveries and helped manage stock and building operations
+- Answered customer calls and resolved questions and issues
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
 
+<!-- ## Activities and Volunteering
+
+`[Dates]`
+__[Organization]__
+
+- [Role and what you did]
+-->
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
