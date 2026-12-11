@@ -384,5 +384,25 @@
     "title": "Hyrum Lambert’s CV",
     "section": "",
     "text": "[Year] Online Book Reading Website Database | GitHub\n\nDesigned and built a complete relational database to support an online book reading website\nModeled the data needed for [books, users, reading activity, etc., edit to match your design] using SQL and MySQL\n\n[Year] BYUI Apartment Evaluator | Microsoft Excel\n\nBuilt an Excel tool that helps students find the best apartment near BYU-Idaho based on their own priorities\nCompared apartment complexes side by side using [criteria such as price, distance, amenities, edit to match]"
+  },
+  {
+    "objectID": "exploration.html#hello-im-hyrum",
+    "href": "exploration.html#hello-im-hyrum",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a data science student at Brigham Young University–Idaho with an interest in technology, programming, data analysis, and problem-solving. I enjoy learning how technology can be used to solve real-world problems and make processes more efficient.\nThrough my coursework and personal projects, I have been developing skills in SQL, MySQL, database management, programming, and Microsoft Excel. I enjoy working with data, building practical solutions, and finding ways to improve existing systems.\nI am always looking for opportunities to expand my knowledge, gain hands-on experience, and develop skills that will help me grow professionally. I value continuous learning, hard work, and the ability to adapt to new challenges.",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "exploration.html#what-im-looking-for",
+    "href": "exploration.html#what-im-looking-for",
+    "title": "About Me",
+    "section": "What I’m Looking For",
+    "text": "What I’m Looking For\nI am seeking a data analyst internship where I can apply what I am learning and contribute to a team. I look forward to connecting with others in the technology field and exploring opportunities.",
+    "crumbs": [
+      "Data Exploration"
+    ]
   }
 ]
