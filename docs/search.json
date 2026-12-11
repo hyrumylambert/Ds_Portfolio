@@ -35,21 +35,21 @@
     "href": "resume.html",
     "title": "Hyrum Lambert’s CV",
     "section": "",
-    "text": "Data Science Student at BYU-Idaho | Rexburg, Idaho\n\nYOUR_EMAIL@example.com | LinkedIn | GitHub\n\n\n\nPursuing a degree in data science at Brigham Young University–Idaho (expected 2028). Looking for internship and entry-level opportunities in data analysis, databases, and data science.\n\n\nSQL and MySQL, database management, Microsoft Excel, programming, data analysis\n\n\n\nUsing technology to solve real-world problems, making processes more efficient, working with data, and improving existing systems.\n\n\n\n\n2022 - 2029 (expected) Brigham Young University–Idaho, Rexburg, ID\n\nB.S. in Data Science\nGPA: 3.691\n\n\n\n\n\n\nSQL, MySQL, database design and management\n\n\n\nMicrosoft Excel, Python, Git and GitHub, Quarto\n\n\n\n\nJun 2021 - Jul 2023 Curry Ace Hardware, Massachusetts\n\nRetail Cashier (part-time)\nHandled customer transactions accurately in a fast-paced, on-site setting\nCoordinated deliveries and helped manage stock and building operations\nAnswered customer calls and resolved questions and issues"
+    "text": "Data Science Student at BYU-Idaho | Rexburg, Idaho\n\nhyrumylambert@gmail.com | LinkedIn | GitHub\n\n\n\nData science student at Brigham Young University–Idaho (expected 2029) seeking a data analyst internship. I enjoy turning data into practical tools that help people make better decisions and make processes more efficient.\n\n\nSQL and MySQL, database design and management, Microsoft Excel, Python, data analysis\n\n\n\nUsing technology to solve real-world problems, working with data, and improving existing systems.\n\n\n\n\n2022 - 2029 (expected) Brigham Young University–Idaho, Rexburg, ID\n\nB.S. in Data Science\nGPA: 3.691\nRelevant coursework: SQL and Databases, Business Statistics, Data Science Programming\n\n\n\n\n[Year] Online Book Reading Website Database | GitHub\n\nDesigned and built a complete relational database to support an online book reading website\nModeled the data needed for [books, users, reading activity, etc., edit to match your design] using SQL and MySQL\n[Optional: add the number of tables, a query you wrote, or something the database can answer]\n\n[Year] BYUI Apartment Evaluator | Microsoft Excel\n\nBuilt an Excel tool that helps students find the best apartment near BYU-Idaho based on their own priorities\nCompared apartment complexes side by side using [criteria such as price, distance, amenities, edit to match]\n[Optional: how many complexes it covers, and whether you or others have used it]\n\n\n\n\n\n\nSQL, MySQL, database design and management\n\n\n\nMicrosoft Excel, Python, Git and GitHub, Quarto\n\n\n\n\nJun 2021 - Jul 2023 Curry Ace Hardware, Massachusetts\n\nRetail Cashier (part-time)\nHandled customer transactions accurately in a fast-paced, on-site setting\nCoordinated deliveries and helped manage stock and building operations\nAnswered customer calls and resolved questions and issues"
   },
   {
     "objectID": "resume.html#currently",
     "href": "resume.html#currently",
     "title": "Hyrum Lambert’s CV",
     "section": "",
-    "text": "Pursuing a degree in data science at Brigham Young University–Idaho (expected 2028). Looking for internship and entry-level opportunities in data analysis, databases, and data science.\n\n\nSQL and MySQL, database management, Microsoft Excel, programming, data analysis\n\n\n\nUsing technology to solve real-world problems, making processes more efficient, working with data, and improving existing systems."
+    "text": "Data science student at Brigham Young University–Idaho (expected 2029) seeking a data analyst internship. I enjoy turning data into practical tools that help people make better decisions and make processes more efficient.\n\n\nSQL and MySQL, database design and management, Microsoft Excel, Python, data analysis\n\n\n\nUsing technology to solve real-world problems, working with data, and improving existing systems."
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
     "title": "Hyrum Lambert’s CV",
     "section": "",
-    "text": "2022 - 2029 (expected) Brigham Young University–Idaho, Rexburg, ID\n\nB.S. in Data Science\nGPA: 3.691"
+    "text": "2022 - 2029 (expected) Brigham Young University–Idaho, Rexburg, ID\n\nB.S. in Data Science\nGPA: 3.691\nRelevant coursework: SQL and Databases, Business Statistics, Data Science Programming"
   },
   {
     "objectID": "resume.html#awards",
@@ -377,5 +377,12 @@
     "title": "Hyrum Lambert’s CV",
     "section": "",
     "text": "Jun 2021 - Jul 2023 Curry Ace Hardware, Massachusetts\n\nRetail Cashier (part-time)\nHandled customer transactions accurately in a fast-paced, on-site setting\nCoordinated deliveries and helped manage stock and building operations\nAnswered customer calls and resolved questions and issues"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Hyrum Lambert’s CV",
+    "section": "",
+    "text": "[Year] Online Book Reading Website Database | GitHub\n\nDesigned and built a complete relational database to support an online book reading website\nModeled the data needed for [books, users, reading activity, etc., edit to match your design] using SQL and MySQL\n[Optional: add the number of tables, a query you wrote, or something the database can answer]\n\n[Year] BYUI Apartment Evaluator | Microsoft Excel\n\nBuilt an Excel tool that helps students find the best apartment near BYU-Idaho based on their own priorities\nCompared apartment complexes side by side using [criteria such as price, distance, amenities, edit to match]\n[Optional: how many complexes it covers, and whether you or others have used it]"
   }
 ]
