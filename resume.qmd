@@ -42,14 +42,12 @@ __Online Book Reading Website Database__ | [GitHub](https://github.com/hyrumylam
 
 - Designed and built a complete relational database to support an online book reading website
 - Modeled the data needed for [books, users, reading activity, etc., edit to match your design] using SQL and MySQL
-- [Optional: add the number of tables, a query you wrote, or something the database can answer]
 
 `[Year]`
 __BYUI Apartment Evaluator__ | Microsoft Excel
 
 - Built an Excel tool that helps students find the best apartment near BYU-Idaho based on their own priorities
 - Compared apartment complexes side by side using [criteria such as price, distance, amenities, edit to match]
-- [Optional: how many complexes it covers, and whether you or others have used it]
 
 
 ## Technical Skills
