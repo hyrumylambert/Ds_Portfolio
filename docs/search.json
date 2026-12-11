@@ -2,7 +2,7 @@
   {
     "objectID": "story_telling.html",
     "href": "story_telling.html",
-    "title": "about me",
+    "title": "Story Telling",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -12,7 +12,7 @@
   {
     "objectID": "story_telling.html#title-2-header",
     "href": "story_telling.html#title-2-header",
-    "title": "about me",
+    "title": "Story Telling",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -97,7 +97,7 @@
   {
     "objectID": "full_stack.html",
     "href": "full_stack.html",
-    "title": "about me",
+    "title": "Full Stack",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -107,7 +107,7 @@
   {
     "objectID": "full_stack.html#title-2-header",
     "href": "full_stack.html#title-2-header",
-    "title": "about me",
+    "title": "Full Stack",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -128,9 +128,9 @@
   {
     "objectID": "competition.html",
     "href": "competition.html",
-    "title": "about me",
+    "title": "Competitions",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "– NA\n\n\n– NA\nMarkDown Basics",
     "crumbs": [
       "Competitions",
       "Competition"
@@ -139,9 +139,9 @@
   {
     "objectID": "competition.html#title-2-header",
     "href": "competition.html#title-2-header",
-    "title": "about me",
+    "title": "Competitions",
     "section": "",
-    "text": "MarkDown Basics",
+    "text": "– NA\nMarkDown Basics",
     "crumbs": [
       "Competitions",
       "Competition"
@@ -194,7 +194,7 @@
   {
     "objectID": "cleansing.html",
     "href": "cleansing.html",
-    "title": "about me",
+    "title": "Data Cleansing",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -204,7 +204,7 @@
   {
     "objectID": "cleansing.html#title-2-header",
     "href": "cleansing.html#title-2-header",
-    "title": "about me",
+    "title": "Data Cleansing",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -269,7 +269,7 @@
   {
     "objectID": "exploration.html",
     "href": "exploration.html",
-    "title": "about me",
+    "title": "Data Exploration",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -279,7 +279,7 @@
   {
     "objectID": "exploration.html#title-2-header",
     "href": "exploration.html#title-2-header",
-    "title": "about me",
+    "title": "Data Exploration",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -300,14 +300,14 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "About Me",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "I am a data science student at Brigham Young University–Idaho with an interest in technology, programming, data analysis, and problem-solving. I enjoy learning how technology can be used to solve real-world problems and make processes more efficient.\nThrough my coursework and personal projects, I have been developing skills in SQL, MySQL, database management, programming, and Microsoft Excel. I enjoy working with data, building practical solutions, and finding ways to improve existing systems.\nI am always looking for opportunities to expand my knowledge, gain hands-on experience, and develop skills that will help me grow professionally. I value continuous learning, hard work, and the ability to adapt to new challenges."
   },
   {
     "objectID": "index.html#title-2-header",
     "href": "index.html#title-2-header",
-    "title": "about me",
+    "title": "Home",
     "section": "",
     "text": "MarkDown Basics"
   },
@@ -325,7 +325,7 @@
   {
     "objectID": "ml.html",
     "href": "ml.html",
-    "title": "about me",
+    "title": "Machine Learning",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -335,7 +335,7 @@
   {
     "objectID": "ml.html#title-2-header",
     "href": "ml.html#title-2-header",
-    "title": "about me",
+    "title": "Machine Learning",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
@@ -404,5 +404,19 @@
     "crumbs": [
       "Data Exploration"
     ]
+  },
+  {
+    "objectID": "index.html#hello-im-hyrum",
+    "href": "index.html#hello-im-hyrum",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a data science student at Brigham Young University–Idaho with an interest in technology, programming, data analysis, and problem-solving. I enjoy learning how technology can be used to solve real-world problems and make processes more efficient.\nThrough my coursework and personal projects, I have been developing skills in SQL, MySQL, database management, programming, and Microsoft Excel. I enjoy working with data, building practical solutions, and finding ways to improve existing systems.\nI am always looking for opportunities to expand my knowledge, gain hands-on experience, and develop skills that will help me grow professionally. I value continuous learning, hard work, and the ability to adapt to new challenges."
+  },
+  {
+    "objectID": "index.html#what-im-looking-for",
+    "href": "index.html#what-im-looking-for",
+    "title": "About Me",
+    "section": "What I’m Looking For",
+    "text": "What I’m Looking For\nI am seeking a data analyst internship where I can apply what I am learning and contribute to a team. I look forward to connecting with others in the technology field and exploring opportunities."
   }
 ]

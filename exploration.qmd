@@ -1,6 +1,6 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
+title: "Data Exploration"
+subtitle: "My Data Science Portfolio"
 # use quarto markdown to 
 ---
 

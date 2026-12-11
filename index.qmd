@@ -1,10 +1,16 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "About Me"
+subtitle: "Hyrum Lambert | Data Science Portfolio"
 ---
 
-# Title 1 Header
-## Title 2 Header
+## Hello, I'm Hyrum
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+I am a data science student at Brigham Young University–Idaho with an interest in technology, programming, data analysis, and problem-solving. I enjoy learning how technology can be used to solve real-world problems and make processes more efficient.
+
+Through my coursework and personal projects, I have been developing skills in SQL, MySQL, database management, programming, and Microsoft Excel. I enjoy working with data, building practical solutions, and finding ways to improve existing systems.
+
+I am always looking for opportunities to expand my knowledge, gain hands-on experience, and develop skills that will help me grow professionally. I value continuous learning, hard work, and the ability to adapt to new challenges.
+
+## What I'm Looking For
+
+I am seeking a **data analyst internship** where I can apply what I am learning and contribute to a team. I look forward to connecting with others in the technology field and exploring opportunities.
