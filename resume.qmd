@@ -18,7 +18,7 @@ Data science student at Brigham Young University–Idaho (expected 2029) seeking
 
 ### Specialized in
 
-SQL and MySQL, database design and management, Microsoft Excel, Python, data analysis
+SQL and MySQL, database design and management, Microsoft Excel, Python, data analysis 
 
 ### Interests
 
