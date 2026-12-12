@@ -37,13 +37,13 @@ __Brigham Young University–Idaho__, Rexburg, ID
 
 ## Projects
 
-`[Year]`
+`2026`
 __Online Book Reading Website Database__ | [GitHub](https://github.com/hyrumylambert/YOUR_REPO)
 
 - Designed and built a complete relational database to support an online book reading website
 - Modeled the data needed for [books, users, reading activity, etc., edit to match your design] using SQL and MySQL
 
-`[Year]`
+`2026`
 __BYUI Apartment Evaluator__ | Microsoft Excel
 
 - Built an Excel tool that helps students find the best apartment near BYU-Idaho based on their own priorities
